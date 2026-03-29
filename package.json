@@ -1,0 +1,12 @@
+{
+  "name": "karupatti-mittai",
+  "version": "1.0.0",
+  "description": "Karupatti Mittai - Healthy Palm Jaggery Chocolates by VJS Food Industries",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve . -p 3000"
+  },
+  "keywords": ["palm jaggery", "chocolate", "healthy", "karupatti"],
+  "author": "VJS Food Industries",
+  "license": "ISC"
+}
